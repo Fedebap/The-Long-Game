@@ -313,6 +313,24 @@
 					"Generated near City States with weight [10]",
 					"Doesn't generate naturally <in [{Grassland} {Fresh Water}] tiles>"]
 	},
+	{ // The Long Game: exotic luxury from Customs houses
+		"name": "Tea",
+		"resourceType": "Luxury",
+		"uniques": ["Doesn't generate naturally", "Excluded from map editor"],
+		"civilopediaText": [{"text": "Brought home by Great Merchants: every Customs house provides Tea. Like any luxury it makes your people happy, and extra copies can be traded."}]
+	},
+	{ // The Long Game: exotic luxury from Customs houses
+		"name": "Porcelain",
+		"resourceType": "Luxury",
+		"uniques": ["Doesn't generate naturally", "Excluded from map editor"],
+		"civilopediaText": [{"text": "Brought home by Great Merchants: with 2 or more Customs houses, each also provides Porcelain. Like any luxury it makes your people happy, and extra copies can be traded."}]
+	},
+	{ // The Long Game: exotic luxury from Customs houses
+		"name": "Chocolate",
+		"resourceType": "Luxury",
+		"uniques": ["Doesn't generate naturally", "Excluded from map editor"],
+		"civilopediaText": [{"text": "Brought home by Great Merchants: with 3 or more Customs houses, each also provides Chocolate. Like any luxury it makes your people happy, and extra copies can be traded."}]
+	},
 	{
 		"name": "Silk",
 		"resourceType": "Luxury",
@@ -526,10 +544,18 @@
 					"Not shown on world screen <when number of [Strain] is less than [1]>"],
 		"civilopediaText": [
 			{"text": "Imperial Strain measures how far your empire has outgrown your rivals."},
-			{"text": "Every turn: Strain = your cities - (125% of the average city count of the other major civilizations) - 1, never below 0."},
+			{"text": "Every turn: Strain = your cities - 125% of the average city count of the other major civilizations (rounded down), never below 0."},
 			{"text": "Each point of Strain: +4% Technology cost, +5% Policy cost, +10% Unhappiness from the number of cities."},
 			{"text": "A bigger empire is still stronger - just with diminishing returns. Overextended civilizations also lose the Call to Arms and Rally the Nation comebacks."}
 		]
+	},
+	{"name": "Campaigning", "resourceType": "Strategic", "uniques": ["Stockpiled", "Cannot be traded", "Doesn't generate naturally", "Excluded from map editor", "Not shown on world screen", "Will not be displayed in Civilopedia"]}, // 1 = a military unit ended the last turn on enemy land
+	{
+		"name": "Barbarian Lore",
+		"resourceType": "Strategic",
+		"uniques": ["Stockpiled", "Cannot be traded", "Doesn't generate naturally", "Excluded from map editor",
+			"Not shown on world screen <when number of [Barbarian Lore] is less than [1]>"],
+		"civilopediaText": [{"text": "From ancient ruins: you know how the Barbarians fight. +20% Strength against Barbarians."}, {"text": "The number shown is the turns remaining."}]
 	},
 	{
 		"name": "War Weariness",
@@ -541,9 +567,9 @@
 					"Not shown on world screen <when number of [War Weariness] is less than [1]>"],
 		"civilopediaText": [
 			{"text": "Your people tire of war."},
-			{"text": "Gained: +2 per turn for each major civilization you are at war with (+3 on Quick, +4 on Very Quick), +5 for declaring war on a major civilization, +1 per military unit lost in such a war, +3 per city conquered, +5 per city lost."},
-			{"text": "At peace it falls by 3 per turn (4 on Quick, 6 on Very Quick). Ending a war halves it."},
-			{"text": "Effect: +5% Unhappiness from population for every 5 War Weariness, up to +50%."}
+			{"text": "Gained: +2 per turn while any of your military units (not Scouts) ended the previous turn on land of a civilization you are at war with (+3 on Quick, +4 on Very Quick), +5 for declaring war on a major civilization, +2 per military unit lost in such a war, +3 per city conquered. Losing a city adds nothing."},
+			{"text": "While your armies are home it falls by 1 per turn at war (2 on Very Quick) and by 3 at peace (4 Quick, 6 Very Quick). Ending a war halves it. It never goes above 50."},
+			{"text": "Effect: +2% Unhappiness from population for every 3 War Weariness (up to +33%) and -3% Production for every 10 (up to -15%)."}
 		]
 	},
 	{

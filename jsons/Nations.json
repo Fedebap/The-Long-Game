@@ -201,9 +201,9 @@
 		"favoredReligion": "Christianity",
 		"uniqueName": "Sacrificial Captives",
 		"uniques": [
-			// The Long Game: + War Weariness recovers 1 faster per turn
+			// The Long Game: + War Weariness recovers 1 faster per turn while the armies are home
 			"Earn [100]% of killed [Military] unit's [Strength] as [Culture]",
-			"Provides [-1] [War Weariness] <when number of [War Weariness] is more than [0]>"
+			"Provides [-1] [War Weariness] <for every [floor(100 / [Speed modifier for [Food]] + 0.5)]> <when number of [War Weariness] is more than [0]> <when number of [Campaigning] is less than [1]> <hidden from users>", "Comment [War Weariness falls 1 faster per turn while your armies are home]"
 		],
 		"cities": ["Tenochtitlan","Teotihuacan","Tlatelolco","Texcoco","Tlaxcala","Calixtlahuaca","Xochicalco","Tlacopan",
 			"Atzcapotzalco","Tzintzuntzan","Malinalco","Tula","Tamuin","Teayo","Cempoala","Chalco","Tlalmanalco",

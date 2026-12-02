@@ -219,7 +219,11 @@
 		"terrainsCanBeBuiltOn": ["Land"],
 		"gold": 4,
 		"uniques": ["Great Improvement", "[+1 Gold] <after discovering [Economics]>", "Removes removable features when built",
-            "Will not be replaced by automated units", "Pillaging this improvement yields approximately [+20 Gold]"]
+            "Will not be replaced by automated units", "Pillaging this improvement yields approximately [+20 Gold]",
+            // The Long Game: Great Merchants bring exotic luxuries home (a new luxury per Customs house, extra copies to trade)
+            "Provides [1] [Tea]",
+            "Provides [1] [Porcelain] <when number of [Owned [Customs house] Tiles] is more than [1]>",
+            "Provides [1] [Chocolate] <when number of [Owned [Customs house] Tiles] is more than [2]>"]
 	},
 	{
 		"name": "Holy site",
@@ -286,7 +290,7 @@
 	{
 		"name": "Market Quarter",
 		"terrainsCanBeBuiltOn": ["Land"],
-		"gold": 2,
+		"gold": 3,
 		"uniques": ["Quarter", "Tile provides yield without assigned population", "Cannot be built on [resource] tiles", "Removes removable features when built", "Will not be replaced by automated units", "Irremovable", "[+1 Gold] for each adjacent [Luxury resource]", "[+2 Gold] for each adjacent [Natural Wonder]"]
 	},
 	{

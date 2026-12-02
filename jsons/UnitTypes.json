@@ -77,7 +77,7 @@
     {
         "name": "Missile",
         "movementType": "Air",
-        "uniques": ["Self-destructs when attacking", "Cannot be intercepted"]
+        "uniques": ["Self-destructs when attacking"] // The Long Game: "Cannot be intercepted" moved to the Guided Missile: nuclear missiles can be shot down
     },
     {
         "name": "Helicopter",

@@ -155,7 +155,7 @@
             // The Long Game B-H1: culture from every kill (vanilla: barbarians only) and faster War Weariness recovery
             "Earn [75]% of killed [Military] unit's [Strength] as [Culture]",
             "Notified of new Barbarian encampments",
-            "Provides [-1] [War Weariness] <when number of [War Weariness] is more than [0]>"
+            "Provides [-1] [War Weariness] <for every [floor(100 / [Speed modifier for [Food]] + 0.5)]> <when number of [War Weariness] is more than [0]> <when number of [Campaigning] is less than [1]> <hidden from users>", "Comment [War Weariness falls 1 faster per turn while your armies are home]"
         ],
         "policies": [
             {

@@ -14,8 +14,9 @@ edificio y opción de evento indica su efecto exacto.
 2. **Construye Quarters.** Distritos ligeros: eliges una casilla, que rinde sin que nadie la trabaje. Una ciudad admite
    un Quarter por cada 4 de población. Varios edificios posteriores (University, Bank, Workshop, Grand Temple) necesitan su Quarter.
 3. **Elige una Legacy en cada era.** Un bonus permanente en tu capital. Tus elecciones van formando la identidad de tu civilización.
-4. **La guerra tiene un precio.** La *War Weariness* sube mientras luchas y vuelve infeliz a tu pueblo. Perder una
-   ciudad o ser atacado te da herramientas para remontar.
+4. **La guerra tiene un precio.** La *War Weariness* sube mientras tu ejército hace campaña en tierra enemiga y con tus
+   bajas; vuelve infeliz a tu pueblo y frena la producción. Defenderte en casa sale barato, y perder una ciudad o ser
+   atacado te da herramientas para remontar.
 5. **Expandirse rinde cada vez menos.** La *Imperial Strain* encarece tecnologías, políticas y felicidad cuando
    tienes muchas más ciudades que tus rivales.
 6. **Lee las ventanas emergentes.** Una bienvenida en el turno 1 y notas breves la primera vez que aparecen la Strain o la
@@ -33,6 +34,9 @@ edificio y opción de evento indica su efecto exacto.
   Palisade (Masonry), tener 3 Hill (Mining), derrotar una unidad (Archery). Planea tus primeras tecnologías según lo
   que vayas a hacer de todos modos.
 - Las tecnologías cuestan un 33% más que en el juego base. Los Insights lo compensan.
+- **Vale la pena desviarse por las ruinas antiguas:** 100–150 Gold, 40 Culture, 60 Science, +2 de población, un Worker
+  gratis (en cualquier dificultad), 20 XP, más mapa revelado o media Great Prophet en Faith. Más o menos el doble que en
+  el juego base. Las pistas sobre campamentos bárbaros dan además +20% de fuerza contra los bárbaros durante 20 turnos.
 
 ## Insights (impulsos tecnológicos)
 
@@ -57,7 +61,7 @@ casilla **rinde sin que un ciudadano la trabaje**. Cada ciudad tiene **un Quarte
 | Quarter | Tecnología | Base | Bonificación | Desbloquea |
 |---|---|---|---|---|
 | Academy Quarter | Writing | +2 Science | +1 por cada Mountain vecina | University |
-| Market Quarter | Currency | +2 Gold | +1 por cada recurso de lujo vecino | Bank |
+| Market Quarter | Currency | +3 Gold | +1 por cada recurso de lujo vecino | Bank |
 | Sacred Grove | Philosophy | +2 Faith, +1 Culture | +1 Faith por cada Forest vecino | Grand Temple |
 | Artisan Quarter | Construction | +2 Production | +1 por cada Mine vecina | Workshop |
 | Garrison Quarter | Bronze Working | +50% de defensa en su casilla; los enemigos vecinos reciben 10 de daño por turno | — | +2 de suministro de unidades, +15% de producción militar en la ciudad |
@@ -85,20 +89,23 @@ una 4.ª opción te da una tecnología gratis en su lugar.
 
 ## Imperial Strain (expansión)
 
-La Strain (barra superior) cuenta tus ciudades por encima del 125% de la media de las demás civilizaciones, con una
-ciudad gratis. Cada punto encarece las tecnologías un **+4%**, las políticas un **+5%** y la infelicidad por número de
+La Strain (barra superior) cuenta tus ciudades por encima del 125% de la media de las demás civilizaciones (redondeado
+hacia abajo). Cada punto encarece las tecnologías un **+4%**, las políticas un **+5%** y la infelicidad por número de
 ciudades un **+10%**. Un imperio grande sigue rindiendo más, solo que cada ciudad extra rinde menos. Con Strain tampoco
 puedes usar *Rally the Nation*, que es para el que va perdiendo.
 
 ## Guerra
 
 **War Weariness** (barra superior):
-- **Sube:** +2 por turno por cada civilización mayor con la que estés en guerra, +5 al declarar la guerra, +1 por cada
-  unidad militar perdida, +3 por cada ciudad que conquistas y +5 por cada ciudad que pierdes. El ritmo por turno se
-  ajusta a la velocidad de juego.
-- **Baja:** −3 por turno en paz (ajustado a la velocidad), y firmar la paz la reduce a la mitad.
-- **Efecto:** cada 5 puntos suman un +5% de infelicidad por población, hasta un +50%.
-- **Ayudan:** Honor, los Aztecs, el Great Bath, la creencia Pax Dei y la Legacy Total Mobilization.
+- **Sube:** +2 por turno mientras tu ejército **hace campaña en tierra enemiga** (alguna unidad militar, salvo los Scouts,
+  terminó allí su turno), +5 al declarar la guerra, +2 por cada unidad militar perdida y +3 por cada ciudad que conquistas.
+  Perder una ciudad no suma nada. Nunca pasa de 50.
+- **Baja:** con tus ejércitos en casa, −1 por turno en guerra y −3 en paz; firmar la paz la reduce a la mitad. Los
+  ritmos se ajustan a la velocidad de juego.
+- **Efecto:** +2% de infelicidad por población cada 3 puntos (hasta un **+33%**) y −3% de Production cada 10 (hasta un **−15%**).
+- **Ayudan (solo con tus ejércitos en casa):** Honor, los Aztecs, la Great Bath, la creencia Pax Dei y la Legacy Total Mobilization.
+- Así, quien se defiende en casa solo paga sus bajas, una guerra sin combates no cuesta nada, y las invasiones largas
+  desgastan al invasor.
 
 Cuando **declaras la guerra**, eliges un **Casus Belli**:
 - *War Fervor*: las unidades nuevas empiezan con +15 XP durante 8 turnos. +2 de War Weariness.
@@ -122,6 +129,15 @@ Cuando **termina una guerra**: **Reconstruction**, +10% de Production durante 10
 Siempre activo:
 - **Desperate Defence**: +10% de fuerza al defenderte de una civilización con más ciudades que tú.
 
+**Armas nucleares** (para que llegar primero no sea ganar):
+- Caras: Manhattan Project 1200 de Production (a mitad de precio en cuanto alguien tenga uno), Atomic Bomb 1200 y
+  Nuclear Missile 2000, y cada una que construyes encarece la siguiente (+300 / +400).
+- Tu pueblo las teme: −2 Happiness por cada arma nuclear que tengas y +10 de War Weariness cada vez que usas una.
+- Defensas: los Anti-Aircraft Gun, Mobile SAM, Fighter y Jet Fighter derriban bombas y misiles nucleares que apunten a 2
+  casillas o menos de ellos (dos intercepciones por turno los antiaéreos y SAM, una los cazas; una salva grande aún
+  puede saturarlos). Los Bomb Shelter
+  llegan antes (Radio), cuestan 200 y van a mitad de precio en cuanto alguien tenga un Manhattan Project.
+
 Todas las duraciones de arriba son para la velocidad Standard y se ajustan a la velocidad de juego.
 
 ## Ejércitos
@@ -134,6 +150,11 @@ Todas las duraciones de arriba son para la velocidad Standard y se ajustan a la 
   - Si una unidad pierde 50 o más de vida en un solo ataque, queda *Shaken*: −15% durante 1 turno.
   - Si derrota a una unidad militar, queda *Emboldened*: +10% durante 2 turnos.
 - El mantenimiento de las unidades sube un 5% por era: los ejércitos permanentes grandes salen cada vez más caros.
+- **Armadas:**
+  - Cuerpo a cuerpo: Trireme → **Quinquereme** (nueva, Optics) → Caravel → Privateer → Ironclad → Destroyer.
+  - A distancia: Galleass → Frigate → **Monitor** (nueva, Steam Power, +25% contra ciudades) → Battleship.
+  - El **Privateer** ya no captura los barcos que hunde: gana Gold por la mitad del daño que hace a barcos.
+  - La **Frigate** tiene 24 de fuerza a distancia (antes 28), cuesta 200 y lucha a −25% contra unidades de tierra.
 
 ## Felicidad y Unrest
 
@@ -198,7 +219,7 @@ Quarter único). Cada componente reemplaza a uno estándar; la Civilopedia muest
   Hwach'a (Trebuchet: 26 de fuerza a distancia) · Turtle Ship (Caravel: 36 de fuerza, solo costa) · Jiphyeonjeon (Academy Quarter: +1 Culture en la casilla, 2 puntos de Great Scientist) · Sanseong (Castle: más fuerte, las unidades vecinas se curan +10)
 - **Egypt** (Ramesses II). +20% de Production en maravillas; sus Artisan Quarter rinden un +50%.
   War Chariot (Chariot Archer: sin Horses, 5 de movimiento) · Burial Tomb (Temple: +2 Happiness, sin mantenimiento, pero oro doble si la capturan) · Deir el-Medina (Artisan Quarter: +15% de Production de maravillas en la ciudad) · Medjay (Spearman: 12 de fuerza, +1 de visión, +25% en Desert)
-- **Aztecs** (Montezuma I). Culture por cada unidad que mata; la War Weariness baja 1 más por turno.
+- **Aztecs** (Montezuma I). Culture por cada unidad que mata; la War Weariness baja 1 más por turno con los ejércitos en casa.
   Jaguar (Warrior: fuerte en Forest y Jungle) · Floating Gardens (Water Mill: +2 Food en Lakes) · Tlachtli (Circus: +1 Faith, +1 Culture) · Teocalli (Sacred Grove: +2 Culture en la casilla)
 - **Byzantium** (Theodora). Una creencia extra al fundar una religión; sus Sacred Grove rinden un +50%.
   Dromon (Trireme: a distancia, +50% contra barcos) · Cataphract (Horseman: 15 de fuerza) · Varangian Guard (Longswordsman: +20% al defender, +10% junto a un Great General) · Katholikon (Temple: +1 Culture, 1 de mantenimiento)
@@ -217,7 +238,7 @@ Quarter único). Cada componente reemplaza a uno estándar; la Civilopedia muest
 - **Inca** (Pachacuti). Las Hills no cuestan movimiento extra; +15% de fuerza en Hills; −50% de mantenimiento de caminos.
   Waraka (Slinger: 7 de fuerza a distancia, +1 de visión) · Terrace farm (granja en Hill: +1 Food por cada Mountain vecina) · Intihuatana (Sacred Grove: +2 Faith por cada Mountain vecina) · Mit'a Laborer (Worker: construye un 25% más rápido)
 - **Sweden** (Gustavus Adolphus). Las ventajas de Alliance duran 40 turnos en vez de 20; declarar amistad da a ambos +10% de generación de Great People; Great Generals +1 de movimiento.
-  Carolean (Rifleman: +15% al atacar) · Hakkapeliitta (Lancer: +1 de movimiento) · Bruk (Forge: +1 Production, +1 Production en Mines) · Regalskepp (Frigate: 30 de fuerza a distancia, +1 de visión)
+  Carolean (Rifleman: +15% al atacar) · Hakkapeliitta (Lancer: +1 de movimiento) · Bruk (Forge: +1 Production, +1 Production en Mines) · Regalskepp (Frigate: 27 de fuerza a distancia en vez de 24, +1 de visión)
 - **The Ottomans** (Suleiman I). Conquistar una ciudad no genera War Weariness; −50% de infelicidad por población en ciudades anexionadas.
   Janissary (Musketman: +25% al atacar, se cura 50 al matar) · Sipahi (Lancer: +1 de movimiento, +1 de visión, saqueo gratis) · Great Bombard (Cannon: 23 de fuerza a distancia) · Hammam (Aqueduct: +1 Happiness)
 - **Zulu** (Shaka). Nunca quedan Shaken; los ascensos necesitan un 25% menos de XP; las unidades cuerpo a cuerpo cuestan la mitad de mantenimiento.
@@ -229,7 +250,7 @@ Quarter único). Cada componente reemplaza a uno estándar; la Civilopedia muest
   - Su apertura también da +1 Culture por Shrine.
   - Theocracy da +1 Happiness por Temple.
   - Completar la rama da un Great Prophet.
-- **Honor** da Culture por matar cualquier unidad militar, no solo bárbaros, y la War Weariness baja más rápido.
+- **Honor** da Culture por matar cualquier unidad militar, no solo bárbaros, y la War Weariness baja más rápido con tus ejércitos en casa.
 - **Liberty**: Citizenship también da +1 Happiness por Quarter, y Meritocracy −10% de infelicidad por población.
 - **Freedom**: Constitution también da +2 Culture por cada mejora de Great Person.
 - **Naval Tradition** suma +2 Gold en las ciudades costeras.
@@ -239,22 +260,33 @@ Quarter único). Cada componente reemplaza a uno estándar; la Civilopedia muest
   - *Star Gazers* (panteón): cada Insight da además 10 Faith.
   - *Holy Groves*: las casillas de Sacred Grove dan +1 Faith y +1 Culture.
   - *Warrior Monks*: las unidades militares nuevas empiezan con +10 XP.
-  - *Pax Dei*: la War Weariness baja más rápido, y Culture por cada ciudad seguidora mientras haya paz.
+  - *Pax Dei*: la War Weariness baja más rápido con tus ejércitos en casa, y Culture por cada ciudad seguidora mientras haya paz.
 - **Maravillas nuevas:**
-  - *Great Bath*: la War Weariness baja 2 por turno.
-  - *Hadrian's Wall*: las unidades enemigas de tierra gastan 1 movimiento extra en tu territorio, +15% de fuerza de ciudad.
+  - *Great Bath*: la War Weariness baja 2 más por turno con tus ejércitos en casa.
+  - *Hadrian's Wall*: una Palisade gratis en cada ciudad (también las futuras), +15% de fuerza de ciudad. (Frenar a
+    los invasores es cosa de la Great Wall.)
   - *House of Wisdom*: cada Insight da además 30 Culture.
   - *Grand Bazaar*: las casillas de Market Quarter dan +2 Gold y +1 Culture.
   - *Palace of Versailles*: las Golden Ages duran un 25% más y su enfoque es el doble de fuerte.
   - *Crystal Palace*: eliges una Legacy extra en cada era posterior.
+- **Maravillas renovadas:**
+  - *Terracotta Army*: el ejército cobra vida: 3 defensores gratis de tu era (Spearman en la era Classical).
+  - *Mausoleum of Halicarnassus*: 200 Gold y 50 Faith cada vez que usas un Great Person (antes 100 Gold), y +25% de
+    Great People en su ciudad.
+- **Los Great Merchant valen la pena:**
+  - Cada *Customs house* trae un lujo exótico: Tea; con 2 o más, también Porcelain; con 3 o más, también Chocolate. Los
+    lujos nuevos alegran a tu pueblo, y las copias de más son una gran moneda de cambio.
+  - La *Trade Mission* ahora funciona con cualquier civilización: dentro de sus fronteras (necesitas paso libre) y sin
+    estar en guerra, gastas el Great Merchant por 300 Gold (+50 por era) o 150 Science (+25 por era). Las ciudades-estado
+    siguen ofreciendo la clásica.
 - **Impuesto a las maravillas:** cada World Wonder que tienes hace que la siguiente tarde un 5% más en construirse.
 
 ## Consejos para multijugador
 
 - **1 contra 1:** la Strain te compara solo con tu rival, así que expandirte mucho más que él te sale caro. Rome y
   Mapuche son quienes mejor manejan las diferencias de tamaño, desde lados opuestos.
-- **Todos contra todos:** declarar la guerra suma War Weariness en cada frente. Las alianzas dan ventajas, y los
-  pactos defensivos facilitan unirse contra el líder.
+- **Todos contra todos:** la War Weariness sale de tus propias campañas, así que si te atacan varios a la vez no se
+  multiplica. Las alianzas dan ventajas, y los pactos defensivos facilitan unirse contra el líder.
 - **Equipos:** el evento Alliance premia las amistades y los pactos defensivos con tus compañeros.
 - Acuerden la velocidad de juego. **Very Quick** (0.5×) está disponible, y todos los temporizadores y ritmos se ajustan a la velocidad.
 - Todos deben usar la misma versión del mod, y no conviene actualizarla a mitad de partida.
@@ -262,6 +294,11 @@ Quarter único). Cada componente reemplaza a uno estándar; la Civilopedia muest
 ## Opcional: The Long Game Fortunes
 
 Una extensión aparte con eventos aleatorios (peste, buenas cosechas, sequías, fiebre del oro, cometas, ataques
-piratas, mercenarios, eruditos errantes, grandes incendios, herejías). Más o menos uno cada 25 turnos en Standard, y
-nunca antes del turno 10. Cada uno encaja con tu situación y te pide decidir. Actívala en cada partida si a tu grupo
-le gustan las sorpresas.
+piratas, mercenarios, eruditos errantes, grandes incendios, herejías y un mago errante). Más o menos uno cada 16
+turnos en Standard, y nunca antes del turno 10. Cada uno encaja con tu situación y te pide decidir. Actívala en cada
+partida si a tu grupo le gustan las sorpresas.
+
+El **Wandering Wizard** (de la era Classical a la Renaissance) ofrece alquimia, bendecir tus campos o el hechizo
+**Meteor** (300 Gold, o a crédito: 15 Gold por turno durante 30 turnos): una unidad de un solo uso que hace caer un
+meteorito a 10 casillas o menos de la ciudad donde espera, como una pequeña bomba atómica sobre el objetivo y todas las casillas de alrededor. Si golpeas a una
+civilización con la que no estás en guerra, se la declaras, y nadie lo olvidará.

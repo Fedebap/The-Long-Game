@@ -12,8 +12,8 @@ in the in-game Civilopedia, and every tech, building and event choice states its
 2. **Build Quarters.** Light districts: pick a tile, it yields without a worker. A city holds one Quarter per 4 Population.
    Later buildings (University, Bank, Workshop, Grand Temple) need the matching Quarter.
 3. **Pick a Legacy each era.** A permanent bonus in your capital; your choices add up to your civ's identity.
-4. **Wars cost something.** *War Weariness* grows while you fight and makes your people unhappy. Losing a city or being
-   attacked gives you comeback tools.
+4. **Wars cost something.** *War Weariness* grows while your army campaigns abroad and with your losses; it makes your
+   people unhappy and slows production. Defending at home is cheap, and losing a city or being attacked gives you comeback tools.
 5. **Expanding has diminishing returns.** *Imperial Strain* makes techs, policies and happiness costlier when you have
    far more cities than your rivals.
 6. **Read the popups.** A welcome note on turn 1 and short notes the first time Strain or War Weariness appear explain
@@ -29,6 +29,9 @@ in the in-game Civilopedia, and every tech, building and event choice states its
 - Early Insights come naturally: found a 2nd city (Pottery), meet a civ (Writing), build a Palisade (Masonry), own
   3 Hills (Mining), defeat a unit (Archery). Plan your first techs around what you'll do anyway.
 - Techs cost 33% more than vanilla. Collecting Insights pays it back.
+- **Ancient ruins are worth the detour:** 100–150 Gold, 40 Culture, 60 Science, +2 Population, a free Worker (any
+  difficulty), 20 XP, a bigger map, or half a Great Prophet's Faith. All about twice vanilla. Hints about barbarian camps
+  also give +20% Strength against Barbarians for 20 turns.
 
 ## Insights (tech boosts)
 
@@ -53,7 +56,7 @@ pick the ones the city needs.
 | Quarter | Tech | Base | Bonus | Unlocks |
 |---|---|---|---|---|
 | Academy Quarter | Writing | +2 Science | +1 per adjacent Mountain | University |
-| Market Quarter | Currency | +2 Gold | +1 per adjacent luxury resource | Bank |
+| Market Quarter | Currency | +3 Gold | +1 per adjacent luxury resource | Bank |
 | Sacred Grove | Philosophy | +2 Faith, +1 Culture | +1 Faith per adjacent Forest | Grand Temple |
 | Artisan Quarter | Construction | +2 Production | +1 per adjacent Mine | Workshop |
 | Garrison Quarter | Bronze Working | +50% defence on its tile; adjacent enemies take 10 damage per turn | — | +2 unit supply, +15% military production in the city |
@@ -80,18 +83,19 @@ free technology instead.
 
 ## Imperial Strain (expansion)
 
-Strain (top bar) = your cities beyond 125% of what the other civs average, with one city free. Each point makes techs
+Strain (top bar) = your cities beyond 125% of what the other civs average (rounded down). Each point makes techs
 **+4%**, policies **+5%** and unhappiness from the number of cities **+10%** more expensive. Wide empires still win
 more, just with diminishing returns. Strain also blocks *Rally the Nation*, which is for the underdog.
 
 ## War
 
 **War Weariness** (top bar):
-- **Gained:** +2 per turn for each major civ you're at war with, +5 for declaring war, +1 per military unit lost, +3 per city
-  you conquer, +5 per city you lose. The per-turn rate is scaled by game speed.
-- **Lost:** −3 per turn at peace (scaled), and making peace halves it.
-- **Effect:** every 5 points add +5% unhappiness from population, up to +50%.
-- **Helps:** Honor, the Aztecs, the Great Bath, the Pax Dei belief, the Total Mobilization Legacy.
+- **Gained:** +2 per turn while your army **campaigns on enemy land** (any military unit except Scouts ended its turn there),
+  +5 for declaring war, +2 per military unit lost, +3 per city you conquer. Losing a city adds nothing. It stops at 50.
+- **Lost:** while your armies are home, −1 per turn at war and −3 at peace; making peace halves it. Rates scale with game speed.
+- **Effect:** +2% unhappiness from population for every 3 points (up to **+33%**) and −3% Production for every 10 (up to **−15%**).
+- **Helps (only while your armies are home):** Honor, the Aztecs, the Great Bath, the Pax Dei belief, the Total Mobilization Legacy.
+- So a defender at home pays only for its losses, a phony war costs nothing, and long invasions wear the invader down.
 
 When you **declare war**, choose a **Casus Belli**:
 - *War Fervor*: new units +15 XP for 8 turns. +2 War Weariness.
@@ -115,6 +119,15 @@ When a **war ends**: **Reconstruction**, +10% Production for 10 turns.
 Always on:
 - **Desperate Defence**: +10% strength when defending against a civ with more cities than you.
 
+**Nuclear weapons** (so that getting there first doesn't mean winning):
+- Expensive: Manhattan Project 1200 Production (half price once anyone has one), Atomic Bomb 1200 and Nuclear Missile
+  2000, and each one you build makes the next dearer (+300 / +400).
+- Your people fear them: −2 Happiness for each nuclear weapon you own, and +10 War Weariness each time you use one.
+- Defences: Anti-Aircraft Guns, Mobile SAMs, Fighters and Jet Fighters shoot down nuclear bombs and missiles aimed within
+  2 tiles of them (two interceptions per turn for anti-air guns and SAMs, one for fighters; a big salvo can still
+  overwhelm them). Bomb Shelters come earlier (Radio),
+  cost 200, and are half price once anyone has a Manhattan Project.
+
 All durations above are for Standard speed and scale with game speed.
 
 ## Armies
@@ -127,6 +140,11 @@ All durations above are for Standard speed and scale with game speed.
   - Losing 50+ HP in one attack makes a unit *Shaken*: −15% for 1 turn.
   - Defeating a military unit makes it *Emboldened*: +10% for 2 turns.
 - Unit upkeep grows 5% per era, so big standing armies get more expensive over time.
+- **Navies:**
+  - Melee: Trireme → **Quinquereme** (new, Optics) → Caravel → Privateer → Ironclad → Destroyer.
+  - Ranged: Galleass → Frigate → **Monitor** (new, Steam Power, +25% vs cities) → Battleship.
+  - The **Privateer** no longer captures the ships it sinks; it earns Gold worth half the damage it deals to ships.
+  - The **Frigate** has 24 ranged strength (was 28), costs 200, and fights land units at −25%.
 
 ## Happiness and Unrest
 
@@ -190,7 +208,7 @@ Quarter). Each component replaces a standard one; the Civilopedia shows the exac
   Hwach'a (Trebuchet: 26 ranged strength) · Turtle Ship (Caravel: 36 strength, coast only) · Jiphyeonjeon (Academy Quarter: +1 Culture on the tile, 2 Great Scientist points) · Sanseong (Castle: stronger, adjacent units heal +10)
 - **Egypt** (Ramesses II). +20% Production towards wonders; Artisan Quarters yield +50%.
   War Chariot (Chariot Archer: no Horses needed, 5 Movement) · Burial Tomb (Temple: +2 Happiness, no upkeep, but double gold if captured) · Deir el-Medina (Artisan Quarter: +15% wonder Production in the city) · Medjay (Spearman: 12 strength, +1 Sight, +25% in Desert)
-- **Aztecs** (Montezuma I). Culture from every kill; War Weariness recovers 1 faster per turn.
+- **Aztecs** (Montezuma I). Culture from every kill; War Weariness recovers 1 faster per turn while the armies are home.
   Jaguar (Warrior: strong in Forest and Jungle) · Floating Gardens (Water Mill: +2 Food on Lakes) · Tlachtli (Circus: +1 Faith, +1 Culture) · Teocalli (Sacred Grove: +2 Culture on the tile)
 - **Byzantium** (Theodora). One extra belief when founding a religion; Sacred Groves yield +50%.
   Dromon (Trireme: ranged, +50% vs ships) · Cataphract (Horseman: 15 strength) · Varangian Guard (Longswordsman: +20% defending, +10% next to a Great General) · Katholikon (Temple: +1 Culture, 1 upkeep)
@@ -209,7 +227,7 @@ Quarter). Each component replaces a standard one; the Civilopedia shows the exac
 - **Inca** (Pachacuti). Hills cost no extra movement; +15% strength on Hills; road upkeep −50%.
   Waraka (Slinger: 7 ranged strength, +1 Sight) · Terrace farm (Hill farm: +1 Food per adjacent Mountain) · Intihuatana (Sacred Grove: +2 Faith per adjacent Mountain) · Mit'a Laborer (Worker: builds 25% faster)
 - **Sweden** (Gustavus Adolphus). Alliance perks last 40 turns instead of 20; declaring friendship gives both sides +10% Great Person generation; Great Generals +1 Movement.
-  Carolean (Rifleman: +15% attacking) · Hakkapeliitta (Lancer: +1 Movement) · Bruk (Forge: +1 Production, +1 Production on Mines) · Regalskepp (Frigate: 30 ranged strength, +1 Sight)
+  Carolean (Rifleman: +15% attacking) · Hakkapeliitta (Lancer: +1 Movement) · Bruk (Forge: +1 Production, +1 Production on Mines) · Regalskepp (Frigate: 27 ranged strength instead of 24, +1 Sight)
 - **The Ottomans** (Suleiman I). Conquering a city causes no War Weariness; −50% unhappiness from population in annexed cities.
   Janissary (Musketman: +25% attacking, heals 50 HP after a kill) · Sipahi (Lancer: +1 Movement, +1 Sight, free pillaging) · Great Bombard (Cannon: 23 ranged strength) · Hammam (Aqueduct: +1 Happiness)
 - **Zulu** (Shaka). Never Shaken; promotions need 25% less XP; melee units −50% upkeep.
@@ -221,7 +239,7 @@ Quarter). Each component replaces a standard one; the Civilopedia shows the exac
   - The opener also gives +1 Culture per Shrine.
   - Theocracy gives +1 Happiness per Temple.
   - Completing the branch gives a Great Prophet.
-- **Honor** gives Culture for killing any military unit, not just barbarians, and War Weariness recovers faster.
+- **Honor** gives Culture for killing any military unit, not just barbarians, and War Weariness recovers faster while your armies are home.
 - **Liberty**: Citizenship also gives +1 Happiness per Quarter, Meritocracy −10% unhappiness from population.
 - **Freedom**: Constitution also gives +2 Culture per Great Person improvement.
 - **Naval Tradition** adds +2 Gold in coastal cities.
@@ -230,22 +248,32 @@ Quarter). Each component replaces a standard one; the Civilopedia shows the exac
   - *Star Gazers* (pantheon): every Insight also gives 10 Faith.
   - *Holy Groves*: Sacred Grove tiles +1 Faith, +1 Culture.
   - *Warrior Monks*: new military units +10 XP.
-  - *Pax Dei*: War Weariness recovers faster, Culture per follower city at peace.
+  - *Pax Dei*: War Weariness recovers faster while your armies are home, Culture per follower city at peace.
 - **New wonders:**
-  - *Great Bath*: War Weariness −2 per turn.
-  - *Hadrian's Wall*: enemy land units spend 1 extra movement in your territory, +15% city strength.
+  - *Great Bath*: War Weariness falls 2 faster per turn while your armies are home.
+  - *Hadrian's Wall*: a free Palisade in every city (even future ones), +15% city strength. (Slowing invaders is the
+    Great Wall's job.)
   - *House of Wisdom*: every Insight also gives 30 Culture.
   - *Grand Bazaar*: Market Quarter tiles +2 Gold, +1 Culture.
   - *Palace of Versailles*: Golden Ages last 25% longer, and your Golden Age focus is twice as strong.
   - *Crystal Palace*: choose one extra Legacy in every later era.
+- **Reworked wonders:**
+  - *Terracotta Army*: the army comes to life: 3 free defenders of your era (Spearmen in the Classical era).
+  - *Mausoleum of Halicarnassus*: 200 Gold and 50 Faith each time you use a Great Person (was 100 Gold), +25% Great
+    People in its city.
+- **Great Merchants are worth having:**
+  - Each *Customs house* brings an exotic luxury: Tea; with 2 or more, also Porcelain; with 3 or more, also Chocolate.
+    New luxuries make your people happy, and extra copies are great trade goods.
+  - *Trade Mission* now works with any civilization: inside its borders (you need open borders) and not at war, spend
+    the Great Merchant for 300 Gold (+50 per era) or 150 Science (+25 per era). City-states still offer the classic one.
 - **Wonder tax:** each World Wonder you own makes the next one 5% slower to build.
 
 ## Multiplayer tips
 
 - **1v1:** Strain compares you only to your opponent, so out-expanding them by a lot costs you. Rome and Mapuche handle size
   differences best, from opposite sides.
-- **Free-for-all:** declaring war costs War Weariness on every front. Alliances give perks, and defensive pacts make
-  dogpiling the leader easier.
+- **Free-for-all:** War Weariness comes from your own campaigns, so being dogpiled doesn't multiply it. Alliances give
+  perks, and defensive pacts make dogpiling the leader easier.
 - **Teams:** the Alliance event rewards friendships and defensive pacts with your teammates.
 - Agree on the game speed. **Very Quick** (0.5×) is supported, and all timers and rates scale with speed.
 - Use the same mod version for everyone, and don't update mid-game.
@@ -253,5 +281,10 @@ Quarter). Each component replaces a standard one; the Civilopedia shows the exac
 ## Optional: The Long Game Fortunes
 
 A separate extension with random events (plague, harvests, droughts, gold rushes, comets, pirate raids, mercenaries,
-wandering scholars, great fires, heresies). About one every 25 turns on Standard, never before turn 10. Each one fits
-your situation and asks for a choice. Enable it per game if your group likes surprises.
+wandering scholars, great fires, heresies, and a wandering wizard). About one every 16 turns on Standard, never before
+turn 10. Each one fits your situation and asks for a choice. Enable it per game if your group likes surprises.
+
+The **Wandering Wizard** (Classical to Renaissance) sells alchemy, a blessing for your fields, or the **Meteor** spell
+(300 Gold, or on credit: 15 Gold per turn for 30 turns): a one-use unit that drops a meteorite within 10 tiles of
+the city it waits in, like a small atomic bomb on
+the target and every tile around it. Hitting a civ you're not at war with declares war, and everyone remembers it.

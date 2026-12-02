@@ -1,5 +1,52 @@
 # Changelog
 
+## v0.4.0-alpha (2026-12-02)
+War Weariness from campaigning, nuclear deterrence, a naval rework, stronger ruins, Great Merchants and wonders. Start new games with it.
+
+- **War Weariness rework** (playtest: the Great Bath or Honor made one side nearly immune, a free debuff on the other):
+  - It now comes from **campaigning on enemy land** (+2 per turn while any of your military units, except Scouts, ended
+    the turn there) and from **losses** (+2 per military unit), plus +5 for declaring war and +3 per city conquered.
+    Being at war no longer costs anything by itself: defenders pay only for their losses, phony wars and dogpiles don't
+    drain the victim, and losing a city adds nothing (Rally the Nation answers it).
+  - While your armies are home it falls by 1 per turn at war, 3 at peace; making peace still halves it. It stops at 50.
+  - **Effect:** +2% unhappiness from population per 3 points (max **+33%**, was +50%) and **−3% Production per 10 (max −15%)**.
+  - The Great Bath, Honor, the Aztecs, Pax Dei and Total Mobilization now only speed up recovery while your armies are
+    home (and scale with game speed), so nothing makes a side immune while it fights.
+- **Imperial Strain:** no more free city. Strain = your cities beyond 125% of the rivals' average, rounded down.
+- Missiles and atomic bombs that blow up on attack no longer count as lost units for War Weariness.
+- **Market Quarter** tile +3 Gold (was +2): it now clearly pays for its upkeep.
+- **Great Merchant** worth having: each Customs house brings an exotic luxury (Tea; with 2+ Customs houses also Porcelain;
+  with 3+ also Chocolate), and the **Trade Mission** works with any civilization at peace (inside its borders): 300 Gold
+  +50 per era, or 150 Science +25 per era.
+- **Wonders:** Hadrian's Wall no longer slows enemies (the Great Wall does): a free Palisade in every city, +15% city
+  strength. Terracotta Army spawns 3 defenders of your era. Mausoleum: 200 Gold (was 100) and 50 Faith per Great Person
+  used, +25% Great People in its city.
+- **Barbarian hints** in ruins: +20% Strength against Barbarians for 20 turns (instead of 50 Gold).
+- **Nukes:** Anti-Aircraft Guns and Mobile SAMs intercept twice per turn (harder to bait).
+- **Naval rework** (playtest: few ships, privateers annoying, frigates too strong):
+  - New **Quinquereme** (Classical melee, Optics, 15 strength) and **Monitor** (Industrial ranged, Steam Power, 42 ranged
+    strength, +25% vs cities). Lines: Trireme → Quinquereme → Caravel → Privateer → Ironclad → Destroyer, and
+    Galleass → Frigate → Monitor → Battleship.
+  - **Privateer** no longer captures the ships it sinks; it earns Gold equal to 50% of the damage it deals to ships.
+  - **Frigate** 28 → 24 ranged strength, 185 → 200 cost, −25% against land units. Sweden's Regalskepp 30 → 27.
+- **Nuclear deterrence** (playtest: whoever gets nukes first just wins):
+  - Much more expensive: Manhattan Project 750 → 1200 (half price once any civ has one), Atomic Bomb 600 → 1200,
+    Nuclear Missile 1000 → 2000, and every nuke you build makes the next one +300 / +400 dearer.
+  - Your people fear them: −2 Happiness per nuclear weapon you own, +10 War Weariness each time you use one.
+  - Answers: Anti-Aircraft Guns, Mobile SAMs, Fighters and Jet Fighters get +300% vs nuclear weapons and usually shoot
+    them down; Nuclear Missiles can now be intercepted (Guided Missiles still can't). Bomb Shelters at Radio (was
+    Telecommunications), 200 Production (was 300), half price once anyone has a Manhattan Project.
+- **Ancient ruins buffed:** Gold 50–100 → 100–150, Culture 20 → 40, survivors +1 → +2 Population, training 10 → 20 XP,
+  a free Worker on every difficulty (was below Prince only), barbarian-camp hints also give 50 Gold and reach 15 tiles,
+  bigger maps, prophecy 33% → 50% of a Great Prophet. New: **ancient scrolls**, +60 Science. (All scaled by game speed.)
+
+**Fortunes extension v0.2.0-alpha** (released together):
+- Events come more often: about every 16 turns on Standard (was 25): 12% chance per turn after an 8-turn cooldown.
+- New event, the **Wandering Wizard** (Classical to Renaissance, twice as likely as other events): alchemy (200 Gold,
+  half the time), a blessing for your fields (+25% growth), burning him (+40 Faith), or the **Meteor** spell for
+  300 Gold (or on credit: 15 Gold per turn for 30 turns, scaled by speed): a one-use unit that strikes within 10
+  tiles like a small atomic bomb (blast radius 1).
+
 ## v0.3.2-alpha (2026-11-20)
 Simpler, rarer Quarters: one terrain bonus each and one Quarter per 4 Population. Start new games with it.
 

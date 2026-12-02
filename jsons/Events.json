@@ -282,7 +282,7 @@
     },
     {
         "name": "About War Weariness",
-        "text": "Our people are tiring of war: War Weariness (top bar). It grows every turn at war and with every unit or city lost. Every 5 points add 5% unhappiness from population. It falls in peace, and making peace halves it.",
+        "text": "Our people are tiring of war: War Weariness (top bar). It grows every turn our army campaigns on enemy land and with every unit we lose. It adds unhappiness from population (up to +33%) and lowers Production (up to -15%). It falls while our armies are home, and making peace halves it.",
         "presentation": "Alert",
         "choices": [{"text": "Understood"}]
     },
@@ -313,6 +313,17 @@
                          "Gain [20] [Faith] <starting from the [Renaissance era]> <(modified by game speed)>", "Gain [15] [Culture] <starting from the [Renaissance era]> <(modified by game speed)>"]},
             {"text": "Tall Tales", "civilopediaText": [{"text": "Travellers pay to hear the story: +100 Gold (+200 from the Renaissance era on), scaled by game speed."}],
              "uniques": ["Gain [100] [Gold] <(modified by game speed)>", "Gain [100] [Gold] <starting from the [Renaissance era]> <(modified by game speed)>"]}
+        ]
+    },
+    {
+        "name": "Trade Mission",
+        "text": "Our merchant's caravan returns from abroad, its wagons heavy. What did they bring home?",
+        "presentation": "Alert",
+        "choices": [
+            {"text": "Gold", "civilopediaText": [{"text": "Fine goods sold at a profit: +300 Gold, +50 more per era (scaled by game speed)."}],
+             "uniques": ["Gain [300] [Gold] <(modified by game speed)>", "Gain [50] [Gold] <for every [Era number]> <(modified by game speed)>"]},
+            {"text": "Ideas", "civilopediaText": [{"text": "Books, instruments and scholars: +150 Science, +25 more per era (scaled by game speed)."}],
+             "uniques": ["Gain [150] [Science] <(modified by game speed)>", "Gain [25] [Science] <for every [Era number]> <(modified by game speed)>"]}
         ]
     },
     {
@@ -476,7 +487,7 @@
         "text": "The modern world demands a choice of priorities.",
         "presentation": "Alert",
         "choices": [
-            {"text": "Total Mobilization", "civilopediaText": [{"text": "+15% Production towards military units while at war. War Weariness falls 1 faster per turn."}], "uniques": ["Gain a free [Total Mobilization Legacy] [in capital] <hidden from users>", "Unavailable <if [Total Mobilization Legacy] is constructed>"]},
+            {"text": "Total Mobilization", "civilopediaText": [{"text": "+15% Production towards military units while at war. War Weariness falls 1 faster per turn while your armies are home."}], "uniques": ["Gain a free [Total Mobilization Legacy] [in capital] <hidden from users>", "Unavailable <if [Total Mobilization Legacy] is constructed>"]},
             {"text": "Consumerism", "civilopediaText": [{"text": "+1 Happiness from each type of luxury resource."}], "uniques": ["Gain a free [Consumerism Legacy] [in capital] <hidden from users>", "Unavailable <if [Consumerism Legacy] is constructed>"]},
             {"text": "Scientific Method", "civilopediaText": [{"text": "+2 Science from every University."}], "uniques": ["Gain a free [Scientific Method Legacy] [in capital] <hidden from users>", "Unavailable <if [Scientific Method Legacy] is constructed>"]},
             {"text": "Rising Star", "civilopediaText": [{"text": "We lag behind the world. Take a free technology instead of a Legacy."}], "uniques": ["Free Technology", "Only available <when number of [Techs Known] is less than [([[Techs Known] resource of [Major] Civilizations] - [Techs Known]) / max(1, [Remaining [Major] Civilizations] - 1) - 2]>", "[+100]% weight to this choice for AI decisions"]},

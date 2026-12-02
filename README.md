@@ -26,12 +26,13 @@ both sides. Big leads still have to be defended, so games stay interesting longe
   Babylon, Persia, the Inca, Sweden and the Ottomans, reworked to use the new systems, plus the **Mapuche** (stronger
   against bigger empires), **Vietnam** (defence on its own forested ground), **Mali** (trade and Market Quarters),
   **Poland** (two Legacies every era) and the **Zulu** (never shaken). Some components are unique Quarters.
-- **War has weight.** *War Weariness* builds up while you fight and fades in peace. Being attacked triggers a *Call to Arms*,
+- **War has weight.** *War Weariness* builds up while your armies campaign abroad and with your losses (unhappiness and
+  less production), and fades when they come home. Being attacked triggers a *Call to Arms*,
   ending a war brings *Reconstruction*, and stronger early cities plus a cheap **Palisade** keep turn-25 rushes from
   deciding a match.
 - **Armies with more texture.** Escort a Battering Ram or Siege Tower to crack city walls, keep a Field Medic behind the
   lines, buy Mercenary Companies with gold, and watch morale: units that take a beating get *Shaken*, and winners get *Emboldened*.
-- **Wonders with personality**, like Hadrian's Wall (enemies crawl through your land), the House of Wisdom
+- **Wonders with personality**, like Hadrian's Wall (a Palisade in every city), the House of Wisdom
   (every Insight also inspires your artists) and the Crystal Palace (an extra Legacy in every later era).
 - **Imperial Strain.** Each city beyond what your rivals average makes techs, policies and happiness a bit costlier.
   Bigger is still better, just with diminishing returns.

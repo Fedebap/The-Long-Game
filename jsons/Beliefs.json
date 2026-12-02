@@ -269,7 +269,7 @@
     {
         "name": "Pax Dei",
         "type": "Founder",
-        "uniques": ["Provides [-1] [War Weariness] <when number of [War Weariness] is more than [0]>",
+        "uniques": ["Provides [-1] [War Weariness] <for every [floor(100 / [Speed modifier for [Food]] + 0.5)]> <when number of [War Weariness] is more than [0]> <when number of [Campaigning] is less than [1]> <hidden from users>", "Comment [War Weariness falls 1 faster per turn while your armies are home]",
             "[+1 Culture] for each global city following this religion <when not at war>"]
     },
     ////////////////////////////////////// Enhancer beliefs ///////////////////////////////////////

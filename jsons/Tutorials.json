@@ -77,10 +77,12 @@
     "name": "War Weariness",
     "civilopediaText": [
       {
-        "text": "War Weariness (top bar) grows while you are at war with major civilizations, when you declare war, lose units, and conquer or lose cities. Every 5 points add +5% unhappiness from population, up to +50%."
+        "text": "War Weariness (top bar) grows while your army campaigns on enemy land (+2 per turn), when you declare war (+5), lose a military unit (+2) or conquer a city (+3). Defending at home costs nothing but your losses. It stops at 50."},
+      {
+        "text": "Effect: +2% unhappiness from population for every 3 points (up to +33%) and -3% Production for every 10 (up to -15%)."
       },
       {
-        "text": "At peace it falls each turn, and ending a war halves it. Honor, the Aztecs, the Great Bath, the Pax Dei belief and the Total Mobilization Legacy help you recover faster."
+        "text": "While your armies are home it falls by 1 per turn (3 at peace), and ending a war halves it. Honor, the Aztecs, the Great Bath, the Pax Dei belief and the Total Mobilization Legacy make it fall faster while your armies are home."
       },
       {
         "text": "When you declare war, choose a Casus Belli: War Fervor (veteran recruits) or Blitz (+1 Movement), each +2 War Weariness, or pay for Propaganda (-5 War Weariness). When someone declares war on you, Call to Arms (Mobilization) speeds up military production. When a war ends, Reconstruction boosts production for a while. If you lose a city, you can Rally the Nation."
@@ -91,7 +93,7 @@
     "name": "Imperial Strain",
     "civilopediaText": [
       {
-        "text": "Imperial Strain (top bar) counts how many cities you have beyond 125% of what the other civilizations average, with one city free."
+        "text": "Imperial Strain (top bar) counts how many cities you have beyond 125% of what the other civilizations average (rounded down)."
       },
       {
         "text": "Each point makes technologies 4% and policies 5% more expensive, and adds 10% unhappiness from the number of cities. A bigger empire is still stronger, just with diminishing returns. Rome tolerates Strain better than others."
@@ -125,6 +127,20 @@
       {"text": "Old Faithful: units that end their turn next to it heal 20 HP, even after moving or fighting", "starred": true},
       {"text": "Cerro de Potosi: while you own it, all your Mines yield +1 Gold", "starred": true},
       {"text": "El Dorado: 500 Gold to the first civilization to discover it", "starred": true}
+    ]
+  },
+  {
+    "name": "Nuclear Weapons",
+    "civilopediaText": [
+      {
+        "text": "Nukes are a last resort, not a win button. The Manhattan Project costs 1200 Production (half price once any civilization has one). Atomic Bombs cost 1200 and Nuclear Missiles 2000, and each one you build makes the next one dearer."
+      },
+      {
+        "text": "Your people fear them: -2 Happiness for each nuclear weapon you own, and +10 War Weariness each time you use one. Every civilization you know will also remember it."
+      },
+      {
+        "text": "Answers: Anti-Aircraft Guns, Mobile SAMs, Fighters and Jet Fighters get +300% Strength against nuclear weapons and usually shoot down a bomb or missile aimed within 2 tiles of them (anti-air guns and SAMs twice per turn, fighters once). Bomb Shelters (Radio, 200 Production, half price once anyone has a Manhattan Project) cut population loss and garrison damage by 75%."
+      }
     ]
   },
   {

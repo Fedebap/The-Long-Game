@@ -161,7 +161,10 @@
 		"culture": 1,
 		"greatPersonPoints": {"Great Merchant": 1},
 		"isWonder": true,
-		"uniques": ["Gain [100] [Gold] <upon expending a [Great Person] unit> <(modified by game speed)>",
+		// The Long Game: 100 -> 200 Gold, + 50 Faith per Great Person used, +25% Great People in the city
+		"uniques": ["Gain [200] [Gold] <upon expending a [Great Person] unit> <(modified by game speed)>",
+			"Gain [50] [Faith] <upon expending a [Great Person] unit> <(modified by game speed)>",
+			"[+25]% Great Person generation [in this city]",
 			"[+2 Gold] from [Marble] tiles [in this city]", "[+2 Gold] from [Stone] tiles [in this city]"],
 		"requiredTech": "Masonry",
 		"quote": "'The whole earth is the tomb of heroic men and their story is not given only on stone over their clay but abides everywhere without visible symbol woven into the stuff of other men's lives.' - Pericles"
@@ -258,6 +261,12 @@
 		"isWonder": true,
 		"greatPersonPoints": {"Great Artist": 1},
 		"requiredTech": "Construction",
+		// The Long Game: the army comes to life: 3 free defenders of your era when it is built
+		"uniques": ["[3] free [Spearman] units appear <before the [Medieval era]>",
+			"[3] free [Pikeman] units appear <during the [Medieval era]>",
+			"[3] free [Musketman] units appear <during the [Renaissance era]>",
+			"[3] free [Rifleman] units appear <during the [Industrial era]>",
+			"[3] free [Infantry] units appear <starting from the [Modern era]>"],
 		"quote": "'Regard your soldiers as your children, and they will follow you into the deepest valleys; look on them as your own beloved sons, and they will stand by you even unto death.' - Sun Tzu"
 	},
 	// Column 4
@@ -942,9 +951,10 @@
 	},
 	{
 		"name": "Manhattan Project",
-		"cost": 750,
+		"cost": 1200, // The Long Game: was 750; half price once any civilization has one
 		"isNationalWonder": true,
-		"uniques": ["Enables nuclear weapon", "Triggers a global alert upon completion", "Cannot be hurried"],
+		"uniques": ["Enables nuclear weapon", "Triggers a global alert upon completion", "Cannot be hurried",
+			"[-50]% production cost <when number of [[Manhattan Project] Buildings by [Major] Civilizations] is more than [0]>"],
 		"requiredTech": "Atomic Theory"
 	},
 	{
@@ -1024,12 +1034,13 @@
 	},
 	{
 		"name": "Bomb Shelter",
-		"cost": 300,
+		"cost": 200, // The Long Game: was 300 at Telecommunications; half price once any civilization has a Manhattan Project
 		"maintenance": 1,
-		"requiredTech": "Telecommunications",
+		"requiredTech": "Radio",
 		"uniques": ["Population loss from nuclear attacks [-75]% [in this city]",
 			"Damage to garrison from nuclear attacks [-75]% [in this city]",
-			"Only available <when nuclear weapons are enabled> <hidden from users>"]
+			"Only available <when nuclear weapons are enabled> <hidden from users>",
+			"[-50]% production cost <when number of [[Manhattan Project] Buildings by [Major] Civilizations] is more than [0]>"]
 	},
 	{
 		"name": "Hubble Space Telescope",
@@ -1177,7 +1188,7 @@
 	{"name": "Conscription Legacy", "cost": 0, "uniques": ["Unbuildable", "Unsellable", "Moves to new capital when capital changes", "Legacy", "[-20]% maintenance costs <for [Military] units>"], "civilopediaText": [{"text": "Legacy (Industrial era): -20% maintenance for military units."}]},
 	{"name": "Factory System Legacy", "cost": 0, "uniques": ["Unbuildable", "Unsellable", "Moves to new capital when capital changes", "Legacy", "[+10]% Production when constructing [All] buildings [in all cities]"], "civilopediaText": [{"text": "Legacy (Industrial era): +10% Production towards buildings in all cities."}]},
 	{"name": "Public Schools Legacy", "cost": 0, "uniques": ["Unbuildable", "Unsellable", "Moves to new capital when capital changes", "Legacy", "[+2 Science] from every [Public School]"], "civilopediaText": [{"text": "Legacy (Industrial era): +2 Science from every Public School."}]},
-	{"name": "Total Mobilization Legacy", "cost": 0, "uniques": ["Unbuildable", "Unsellable", "Moves to new capital when capital changes", "Legacy", "[+15]% Production when constructing [Military] units [in all cities] <when at war>", "Provides [-1] [War Weariness] <when number of [War Weariness] is more than [0]>"], "civilopediaText": [{"text": "Legacy (Modern era): +15% Production towards military units while at war. War Weariness falls 1 faster per turn."}]},
+	{"name": "Total Mobilization Legacy", "cost": 0, "uniques": ["Unbuildable", "Unsellable", "Moves to new capital when capital changes", "Legacy", "[+15]% Production when constructing [Military] units [in all cities] <when at war>", "Provides [-1] [War Weariness] <for every [floor(100 / [Speed modifier for [Food]] + 0.5)]> <when number of [War Weariness] is more than [0]> <when number of [Campaigning] is less than [1]> <hidden from users>", "Comment [War Weariness falls 1 faster per turn while your armies are home]"], "civilopediaText": [{"text": "Legacy (Modern era): +15% Production towards military units while at war. War Weariness falls 1 faster per turn."}]},
 	{"name": "Consumerism Legacy", "cost": 0, "uniques": ["Unbuildable", "Unsellable", "Moves to new capital when capital changes", "Legacy", "[+1] Happiness from each type of luxury resource"], "civilopediaText": [{"text": "Legacy (Modern era): +1 Happiness from each type of luxury resource."}]},
 	{"name": "Scientific Method Legacy", "cost": 0, "uniques": ["Unbuildable", "Unsellable", "Moves to new capital when capital changes", "Legacy", "[+2 Science] from every [University]"], "civilopediaText": [{"text": "Legacy (Modern era): +2 Science from every University."}]},
 	{"name": "Deterrence Legacy", "cost": 0, "uniques": ["Unbuildable", "Unsellable", "Moves to new capital when capital changes", "Legacy", "[+25]% Strength for cities"], "civilopediaText": [{"text": "Legacy (Atomic era): +25% Strength for cities."}]},
@@ -1190,8 +1201,8 @@
 	// The Long Game: unique buildings of the new civilizations
 	{"name": "Suguba", "gold": 3, "specialistSlots": {"Merchant": 1}, "hurryCostModifier": 25, "percentStatBonus": {"gold": 25}, "requiredTech": "Currency", "replaces": "Market", "uniqueTo": "Mali", "faith": 1},
 	// The Long Game: wonders with personality (Q3)
-	{"name": "Great Bath", "isWonder": true, "requiredTech": "Pottery", "happiness": 2, "faith": 1, "uniques": ["Provides [-2] [War Weariness] <when number of [War Weariness] is more than [1]>"], "quote": "Clean water, clean minds: the city that bathes together, endures together."},
-	{"name": "Hadrian's Wall", "isWonder": true, "requiredTech": "Construction", "culture": 1, "uniques": ["Enemy [Land] units must spend [1] extra movement points when inside your territory", "[+15]% Strength for cities"], "quote": "Build a wall from sea to sea, and let them count the miles it costs to cross it."},
+	{"name": "Great Bath", "isWonder": true, "requiredTech": "Pottery", "happiness": 2, "faith": 1, "uniques": ["Provides [-1] [War Weariness] <for every [floor(200 / [Speed modifier for [Food]] + 0.5)]> <when number of [War Weariness] is more than [0]> <when number of [Campaigning] is less than [1]> <hidden from users>", "Comment [War Weariness falls 2 faster per turn while your armies are home]"], "quote": "Clean water, clean minds: the city that bathes together, endures together."},
+	{"name": "Hadrian's Wall", "isWonder": true, "requiredTech": "Construction", "culture": 1, "uniques": ["[+15]% Strength for cities", "Gain a free [Palisade] [in all cities]"], "quote": "Build a wall from sea to sea, and let them count the miles it costs to cross it."},
 	{"name": "House of Wisdom", "isWonder": true, "requiredTech": "Education", "science": 3, "greatPersonPoints": {"Great Scientist": 2}, "uniques": ["Comment [Every Insight you earn also grants 30 Culture (scaled by game speed)]"], "quote": "Translate every book, invite every scholar: knowledge grows where it is shared."},
 	{"name": "Grand Bazaar", "isWonder": true, "requiredTech": "Guilds", "gold": 3, "greatPersonPoints": {"Great Merchant": 2},
 	 "uniques": ["[+2 Gold, +1 Culture] from [Market Quarter] tiles [in all cities]"],

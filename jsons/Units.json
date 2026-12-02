@@ -134,9 +134,22 @@
 		"cost": 45,
 		"requiredTech": "Sailing",
 		"uniques": ["Cannot enter ocean tiles", "Never appears as a Barbarian unit"],
+		"upgradesTo": "Quinquereme", // The Long Game: was Caravel
+		"obsoleteTech": "Optics", // The Long Game: was Astronomy
+		"attackSound": "nonmetalhit"
+	},
+	{ // The Long Game: new Classical warship, fills the gap between the Trireme and the Caravel
+		"name": "Quinquereme",
+		"unitType": "Melee Water",
+		"movement": 4,
+		"strength": 15,
+		"cost": 70,
+		"requiredTech": "Optics",
+		"uniques": ["Cannot enter ocean tiles"],
 		"upgradesTo": "Caravel",
 		"obsoleteTech": "Astronomy",
-		"attackSound": "nonmetalhit"
+		"attackSound": "nonmetalhit",
+		"civilopediaText": [{"text": "A Classical war galley with five banks of oars, built to ram and board. Bridges the Trireme and the Caravel."}]
 	},
 
 	{
@@ -448,8 +461,8 @@
 		"strength": 20,
 		"cost": 120,
 		"requiredTech": "Astronomy",
-		"upgradesTo": "Ironclad",
-		"obsoleteTech": "Combustion",
+		"upgradesTo": "Privateer", // The Long Game: melee line Trireme > Quinquereme > Caravel > Privateer > Ironclad > Destroyer
+		"obsoleteTech": "Navigation", // The Long Game: was Combustion
 		"uniques": ["[+1] Sight", "Withdraws before melee combat <with [80]% chance>"],
 		"hurryCostModifier": 30,
 		"attackSound": "cannon"
@@ -491,8 +504,11 @@
 		"strength": 25,
 		"cost": 150,
 		"requiredTech": "Navigation",
-		"upgradesTo": "Destroyer",
-		"promotions": ["Coastal Raider I", "[Privateer] ability"],
+		"upgradesTo": "Ironclad", // The Long Game: was Destroyer
+		"obsoleteTech": "Steam Power",
+		// The Long Game: no longer captures the ships it sinks (annoying in play); it profits from them instead
+		"promotions": ["Coastal Raider I"],
+		"uniques": ["Earn [50]% of the damage done to [Water] units as [Gold]"],
 		"attackSound": "cannon"
 	},
 
@@ -501,12 +517,13 @@
 		"unitType": "Ranged Water",
 		"movement": 5,
 		"strength": 25,
-		"rangedStrength": 28,
-		"cost": 185,
+		"rangedStrength": 24, // The Long Game: was 28 (too strong at Navigation)
+		"cost": 200, // The Long Game: was 185
 		"requiredResource": "Iron",
 		"requiredTech": "Navigation",
-		"obsoleteTech": "Electronics",
-		"upgradesTo": "Battleship",
+		"obsoleteTech": "Steam Power", // The Long Game: was Electronics
+		"upgradesTo": "Monitor", // The Long Game: was Battleship
+		"uniques": ["[-25]% Strength <vs [Land] units>"], // a ship of the line, not shore artillery
 		"hurryCostModifier": 20,
 		"attackSound": "shipCannonVolley"
 	},
@@ -597,6 +614,21 @@
 		"obsoleteTech": "Combustion",
 		"uniques": ["[+33]% Strength <vs cities>","Double movement in [Coast]", "Never appears as a Barbarian unit"],
 		"attackSound": "shipguns"
+	},
+	{ // The Long Game: new Industrial ranged ship between the Frigate and the Battleship
+		"name": "Monitor",
+		"unitType": "Ranged Water",
+		"movement": 4,
+		"strength": 35,
+		"rangedStrength": 42,
+		"cost": 260,
+		"requiredTech": "Steam Power",
+		"requiredResource": "Coal",
+		"uniques": ["[+25]% Strength <vs cities>", "Never appears as a Barbarian unit"],
+		"upgradesTo": "Battleship",
+		"obsoleteTech": "Electronics",
+		"attackSound": "shipCannonVolley",
+		"civilopediaText": [{"text": "A low, armoured steamship with a rotating gun turret: the first modern gunship, good at shelling coastal forts. Bridges the Frigate and the Battleship."}]
 	},
 	{
 		"name": "Artillery",
@@ -728,7 +760,7 @@
 		"requiredTech": "Ballistics",
 		"upgradesTo": "Mobile SAM",
 		"obsoleteTech": "Rocketry",
-		"uniques": ["[100]% chance to intercept air attacks", "[+150]% Strength <vs [Air] units>", "[+150]% Strength <vs [Helicopter] units>", "Never appears as a Barbarian unit"],
+		"uniques": ["[100]% chance to intercept air attacks", "[+150]% Strength <vs [Air] units>", "[+300]% Strength <vs [Nuclear Weapon] units>", "[1] extra interceptions may be made per turn", "[+150]% Strength <vs [Helicopter] units>", "Never appears as a Barbarian unit"],
 		"attackSound": "machinegun"
 	},
 	{
@@ -782,7 +814,7 @@
 		"requiredTech": "Radar",
 		"requiredResource": "Oil",
 		"upgradesTo": "Jet Fighter",
-		"uniques": ["[100]% chance to intercept air attacks", "[+150]% Strength <vs [Bomber] units>", "[+150]% Strength <vs [Helicopter] units>"],
+		"uniques": ["[100]% chance to intercept air attacks", "[+150]% Strength <vs [Bomber] units>", "[+300]% Strength <vs [Nuclear Weapon] units>", "[+150]% Strength <vs [Helicopter] units>"],
 		"attackSound": "machinegun"
 	},
 
@@ -839,15 +871,14 @@
 		"name": "Atomic Bomb",
 		"unitType": "Atomic Bomber",
 		"movement": 1,
-		"strength": 150,
+		"strength": 60, // The Long Game: was 150 (only used to resist interception), no Evasion: anti-air can shoot it down
 		"rangedStrength": 150,
 		"range": 10,
-		"cost": 600,
+		"cost": 1200, // The Long Game: was 600, and each one built adds 300
 		"requiredTech": "Nuclear Fission",
 		"requiredResource": "Uranium",
-		"promotions" : ["Evasion"],
 		"uniques": ["Nuclear weapon of Strength [1]", "Only available <if [Manhattan Project] is constructed>", "Self-destructs when attacking",
-			"Blast radius [2]"],
+			"Blast radius [2]", "Cost increases by [300] when built"],
 		"attackSound": "nuke"
 		// Plane rather than a missile - can be based in city or Carrier only.
 		// Can be intercepted, but must die for it not to take effect.
@@ -875,7 +906,7 @@
 		"strength": 65,
 		"cost": 425,
 		"requiredTech": "Rocketry",
-		"uniques": ["[100]% chance to intercept air attacks", "[+150]% Strength <vs [Air] units>",
+		"uniques": ["[100]% chance to intercept air attacks", "[+150]% Strength <vs [Air] units>", "[+300]% Strength <vs [Nuclear Weapon] units>", "[1] extra interceptions may be made per turn",
 			"[+150]% Strength <vs [Helicopter] units>", "Never appears as a Barbarian unit"],
 		"attackSound": "missile"
 	},
@@ -888,20 +919,20 @@
 		"range": 8,
 		"cost": 150,
 		"requiredTech": "Advanced Ballistics",
-		"uniques": ["[-100]% maintenance costs"],
+		"uniques": ["[-100]% maintenance costs", "Cannot be intercepted"], // The Long Game: moved here from the Missile type
 		"attackSound": "missile"
 	},
 	{
 		"name": "Nuclear Missile",
 		"unitType": "Missile",
 		"movement": 1,
-		"strength": 300,
+		"strength": 80, // The Long Game: was 300 (only used to resist interception); missiles can now be intercepted
 		"rangedStrength": 300,
 		"range": 12,
-		"cost": 1000,
+		"cost": 2000, // The Long Game: was 1000, and each one built adds 400
 		"requiredTech": "Advanced Ballistics",
 		"uniques": ["Nuclear weapon of Strength [2]", "Only available <if [Manhattan Project] is constructed>",
-			"Blast radius [2]", "Consumes [2] [Uranium]"],
+			"Blast radius [2]", "Consumes [2] [Uranium]", "Cost increases by [400] when built"],
 		"attackSound": "nuke"
 	},
 	{
@@ -980,7 +1011,7 @@
 		"cost": 425,
 		"requiredTech": "Lasers",
 		"requiredResource": "Aluminum",
-		"uniques": ["[100]% chance to intercept air attacks", "[+150]% Strength <vs [Bomber] units>", "[+150]% Strength <vs [Helicopter] units>"],
+		"uniques": ["[100]% chance to intercept air attacks", "[+150]% Strength <vs [Bomber] units>", "[+300]% Strength <vs [Nuclear Weapon] units>", "[+150]% Strength <vs [Helicopter] units>"],
 		"attackSound": "jetgun"
 	},
 	{
@@ -1038,6 +1069,8 @@
 		"unitType": "Civilian",
 		"uniques": ["Can undertake a trade mission with City-State, giving a large sum of gold and [30] Influence",
             "Can instantly construct a [Customs house] improvement <by consuming this unit>",
+            // The Long Game: trade missions to any civilization (inside its borders, not at war)
+            "Triggers a [Trade Mission] event <by consuming this unit> <in [{non-[your]} {non-[Unowned]}] tiles> <in tiles without [Enemy Land]>",
             "Is part of Great Person group [Great Person]",
             "[This Unit] gets a name from the [Merchant] group",
 			"Great Person - [Gold]", "Unbuildable", "Uncapturable"],
@@ -1186,7 +1219,7 @@
 	{"name": "Mit'a Laborer", "uniqueTo": "Inca", "replaces": "Worker", "unitType": "Civilian", "movement": 2, "requiredTech": "Agriculture", "uniques": ["Can build [Land] improvements on tiles", "Automation is a primary action", "Can build [All] improvements at a [+25]% rate"], "cost": 70, "civilopediaText": [{"text": "Labour owed to the state built the roads and terraces of the empire. A Worker that builds improvements 25% faster."}]},
 	{"name": "Carolean", "uniqueTo": "Sweden", "replaces": "Rifleman", "unitType": "Gunpowder", "movement": 2, "strength": 34, "cost": 225, "requiredTech": "Rifling", "obsoleteTech": "Replaceable Parts", "upgradesTo": "Great War Infantry", "attackSound": "shot", "uniques": ["[+15]% Strength <when attacking>"], "civilopediaText": [{"text": "Charles XII's disciplined infantry, famous for the bayonet charge. A Rifleman with +15% when attacking."}]},
 	{"name": "Hakkapeliitta", "uniqueTo": "Sweden", "replaces": "Lancer", "unitType": "Mounted", "movement": 4, "strength": 25, "cost": 185, "requiredTech": "Metallurgy", "requiredResource": "Horses", "uniques": ["Can move after attacking", "No defensive terrain bonus", "[-33]% Strength <vs cities> <when attacking>", "Never appears as a Barbarian unit", "[+1] Movement"], "promotions": ["Formation I"], "upgradesTo": "Anti-Tank Gun", "obsoleteTech": "Combined Arms", "attackSound": "horse", "civilopediaText": [{"text": "Finnish light cavalry of the Thirty Years' War. A Lancer with +1 Movement."}]},
-	{"name": "Regalskepp", "uniqueTo": "Sweden", "replaces": "Frigate", "unitType": "Ranged Water", "movement": 5, "strength": 25, "rangedStrength": 30, "cost": 185, "requiredResource": "Iron", "requiredTech": "Navigation", "obsoleteTech": "Electronics", "upgradesTo": "Battleship", "hurryCostModifier": 20, "attackSound": "shipCannonVolley", "uniques": ["[+1] Sight"], "civilopediaText": [{"text": "A royal ship of the line, like the Vasa. A Frigate with 30 ranged strength (was 28) and +1 Sight."}]},
+	{"name": "Regalskepp", "uniqueTo": "Sweden", "replaces": "Frigate", "unitType": "Ranged Water", "movement": 5, "strength": 25, "rangedStrength": 27, "cost": 200, "requiredResource": "Iron", "requiredTech": "Navigation", "obsoleteTech": "Steam Power", "upgradesTo": "Monitor", "uniques": ["[-25]% Strength <vs [Land] units>", "[+1] Sight"], "hurryCostModifier": 20, "attackSound": "shipCannonVolley", "civilopediaText": [{"text": "A royal ship of the line, like the Vasa. A Frigate with 27 ranged strength (Frigate: 24) and +1 Sight."}]},
 	{"name": "Impi", "uniqueTo": "Zulu", "replaces": "Pikeman", "unitType": "Sword", "movement": 2, "strength": 16, "cost": 90, "requiredTech": "Civil Service", "uniques": ["[+50]% Strength <vs [Mounted] units>", "[+1] Movement"], "upgradesTo": "Lancer", "obsoleteTech": "Metallurgy", "attackSound": "metalhit", "civilopediaText": [{"text": "Shaka's fast-moving regiments in the 'horns of the buffalo'. A Pikeman with +1 Movement."}]},
 	{"name": "Isijula Thrower", "uniqueTo": "Zulu", "replaces": "Archer", "unitType": "Archery", "movement": 2, "strength": 5, "rangedStrength": 8, "cost": 40, "requiredTech": "Archery", "obsoleteTech": "Construction", "upgradesTo": "Composite Bowman", "attackSound": "arrow", "civilopediaText": [{"text": "Warriors with throwing spears. An Archer with 8 ranged strength (was 7)."}]},
 	{"name": "Janissary", "uniqueTo": "The Ottomans", "replaces": "Musketman", "unitType": "Gunpowder", "movement": 2, "strength": 24, "cost": 150, "requiredTech": "Gunpowder", "upgradesTo": "Rifleman", "obsoleteTech": "Rifling", "attackSound": "shot", "uniques": ["Heals [50] damage if it kills a unit", "[+25]% Strength <when attacking>"], "civilopediaText": [{"text": "The Sultan's elite standing infantry. A Musketman with +25% when attacking that heals 50 HP after a kill."}]},

@@ -1,9 +1,9 @@
 [
     {
         "name": "discover cultural artifacts",
-        "notification": "We have discovered cultural artifacts in the ruins! (+20 culture)",
+        "notification": "We have discovered cultural artifacts in the ruins!",
         "uniques": [
-            "Gain [20] [Culture] <(modified by game speed)>",
+            "Gain [40] [Culture] <(modified by game speed)>", // The Long Game: was 20
             "Play [policy] sound"
         ],
         "color": "#cf8ff7"
@@ -11,8 +11,7 @@
     {
         "name": "squatters willing to work for you",
         "notification": "A [Worker] has joined us!",
-        "uniques": ["Free [Worker] found in the ruins", "Unavailable <on [Prince] difficulty or higher>"],
-        "excludedDifficulties": ["Prince", "King", "Emperor", "Immortal", "Deity"]
+        "uniques": ["Free [Worker] found in the ruins"] // The Long Game: on every difficulty (was below Prince only)
     },
     {
         "name": "squatters wishing to settle under your rule",
@@ -27,7 +26,7 @@
         "name": "your exploring unit receives training",
         "notification": "An ancient tribe trained us in their ways of combat!",
         "uniques": [
-            "[This Unit] gains [10] XP", "Only available <after turn number [10]>",
+            "[This Unit] gains [20] XP", "Only available <after turn number [10]>", // The Long Game: was 10
             "Unavailable <for [Civilian] units>",
             "Play [promote] sound"
         ]
@@ -36,7 +35,7 @@
         "name": "survivors (adds population to a city)",
         "notification": "We have found survivors in the ruins! Population added to [cityName].",
         "uniques": [
-            "[+1] population in a random city", // This can't be easily added to cityFilter, as it is non-deterministic
+            "[+2] population in a random city", // The Long Game: was +1. (This can't be easily added to cityFilter, as it is non-deterministic)
             "Play [wagon] sound"
         ],
         "color": "#81c784"
@@ -45,7 +44,7 @@
         "name": "a stash of gold",
         "notification": "", // trigger notification only
         "uniques": [
-            "Gain [50]-[100] [Gold] <(modified by game speed)>",
+            "Gain [100]-[150] [Gold] <(modified by game speed)>", // The Long Game: was 50-100
             "Play [coin] sound"
         ],
         "color": "#ffeb7f"
@@ -56,6 +55,12 @@
         "uniques": ["[1] free random researchable Tech(s) from the [Ancient era]"],
 		"color": "#7f7fff"
     },
+    { // The Long Game: new
+        "name": "ancient scrolls",
+        "notification": "We have found ancient scrolls in the ruins, full of forgotten knowledge!",
+        "uniques": ["Gain [60] [Science] <(modified by game speed)>", "Play [policy] sound"],
+        "color": "#7f7fff"
+    },
     {
         "name": "advanced weaponry for your explorer",
         "notification": "Our unit finds advanced weaponry hidden in the ruins!",
@@ -63,13 +68,14 @@
     },
     {
         "name": "reveal nearby Barbarian camps",
-        "notification": "You find evidence of Barbarian activity. Nearby Barbarian camps are revealed!",
-        "uniques": ["Reveal up to [All] [Barbarian encampment] within a [10] tile radius"]
+        "notification": "You find evidence of Barbarian activity and learn how they fight: +20% Strength against Barbarians for 20 turns. Nearby Barbarian camps are revealed!",
+        "uniques": ["Reveal up to [All] [Barbarian encampment] within a [15] tile radius", // The Long Game: was 10 tiles
+            "Set [Barbarian Lore] to [max([Barbarian Lore], floor(20 * [Speed modifier for [Food]] / 100 + 0.5))] <hidden from users>"]
     },
     {
         "name": "find a crudely-drawn map",
         "notification": "We have found a crudely-drawn map in the ruins!",
-        "uniques": ["From a randomly chosen tile [4] tiles away from the ruins, reveal tiles up to [4] tiles away with [80]% chance"]
+        "uniques": ["From a randomly chosen tile [5] tiles away from the ruins, reveal tiles up to [6] tiles away with [100]% chance"] // The Long Game: was 4 / 4 / 80%
     },
     {
         "name": "discover holy symbols",
@@ -84,7 +90,7 @@
         "name": "an ancient prophecy",
         "notification": "We have found an ancient prophecy in the ruins, greatly increasing our spiritual connection! (+[faithAmount] Faith)",
         "uniques": [
-            "Only available <when religion is enabled>", "Gain enough Faith for [33]% of a Great Prophet", "Unavailable <after generating a Great Prophet>",
+            "Only available <when religion is enabled>", "Gain enough Faith for [50]% of a Great Prophet", "Unavailable <after generating a Great Prophet>", // The Long Game: was 33%
             "Only available <after founding a Pantheon>", "Only available <after turn number [20]>",
             "Play [choir] sound"
         ],
